@@ -4,7 +4,7 @@ variable "resource_group_name" {
 }
 
 variable "resource_group_location" {
-  description = "The location of the resource group to create"
+  description = "The location of the resource group to create."
   type        = string
   default     = "France Central"
 }
